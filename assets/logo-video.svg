@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-label="Editable Sukura video blossom play vector logo">
+<title>Sukura Video | editable vector blossom play mark</title>
+<desc>Sukura Pix's blossom in the video app's purples (around #D735AC, on the night plum ground): five editable petal groups, the decorations, and at its heart a dark disc with the play triangle (group play-button) where Pix has its lens. All shapes are real vector paths.</desc>
+<defs>
+ <radialGradient id="background" cx="58%" cy="51%" r="75%"><stop offset="0" stop-color="#3a0d4f"/><stop offset="0.48" stop-color="#1a0628"/><stop offset="1" stop-color="#07020e"/></radialGradient>
+ <radialGradient id="ambient" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#c22fd0" stop-opacity="0.28"/><stop offset="1" stop-color="#c22fd0" stop-opacity="0"/></radialGradient>
+ <linearGradient id="petalPink" x1="0" y1="0" x2=".90" y2="1"><stop offset="0" stop-color="#fbe3f6"/><stop offset="0.17" stop-color="#ec8fd6"/><stop offset="0.5" stop-color="#D735AC"/><stop offset="0.83" stop-color="#8a1fa0"/><stop offset="1" stop-color="#4B046E"/></linearGradient>
+ <linearGradient id="petalRose" x1="0" y1="0" x2="1" y2=".9"><stop offset="0" stop-color="#fbe3f6"/><stop offset="0.26" stop-color="#ec8fd6"/><stop offset="0.64" stop-color="#D735AC"/><stop offset="1" stop-color="#8a1fa0"/></linearGradient>
+ <linearGradient id="petalLilac" x1=".1" y1=".1" x2="1" y2="1"><stop offset="0" stop-color="#eadcff"/><stop offset="0.28" stop-color="#b98af5"/><stop offset="0.63" stop-color="#8246e0"/><stop offset="1" stop-color="#4b1f9e"/></linearGradient>
+ <linearGradient id="petalViolet" x1=".1" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.21" stop-color="#b98af5"/><stop offset="0.58" stop-color="#8246e0"/><stop offset="0.85" stop-color="#4b1f9e"/><stop offset="1" stop-color="#2e0f66"/></linearGradient>
+ <linearGradient id="petalMagenta" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fbe3f6"/><stop offset="0.28" stop-color="#ec8fd6"/><stop offset="0.62" stop-color="#D735AC"/><stop offset="1" stop-color="#8a1fa0"/></linearGradient>
+ <radialGradient id="petalRootShade" gradientUnits="userSpaceOnUse" cx="2" cy="-23" r="350"><stop offset="0" stop-color="#10041f" stop-opacity=".63"/><stop offset=".32" stop-color="#200638" stop-opacity=".25"/><stop offset=".77" stop-color="#76387f" stop-opacity=".035"/><stop offset="1" stop-color="#220023" stop-opacity="0"/></radialGradient>
+ <linearGradient id="shine" x1="0" y1="0" x2=".7" y2="1"><stop offset="0" stop-color="white" stop-opacity=".62"/><stop offset=".45" stop-color="#fff6fe" stop-opacity=".23"/><stop offset="1" stop-color="white" stop-opacity="0"/></linearGradient>
+ <linearGradient id="rim" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fbe3f6"/><stop offset="0.23" stop-color="#D735AC"/><stop offset="0.6" stop-color="#4b1f9e"/><stop offset="1" stop-color="#b98af5"/></linearGradient>
+ <radialGradient id="lensOuter" cx="40%" cy="31%" r="71%"><stop offset="0" stop-color="#c049ec"/><stop offset=".23" stop-color="#43137d"/><stop offset=".62" stop-color="#150a42"/><stop offset=".85" stop-color="#090523"/><stop offset="1" stop-color="#040616"/></radialGradient>
+ <radialGradient id="lensMiddle" cx="31%" cy="27%" r="79%"><stop offset="0" stop-color="#fd61e8"/><stop offset=".20" stop-color="#6922a9"/><stop offset=".48" stop-color="#311581"/><stop offset=".72" stop-color="#0e0d48"/><stop offset="1" stop-color="#070b23"/></radialGradient>
+ <radialGradient id="lensGlass" cx="35%" cy="27%" r="79%"><stop offset="0" stop-color="#ee72ff"/><stop offset=".22" stop-color="#a42ecb"/><stop offset=".45" stop-color="#381082"/><stop offset=".71" stop-color="#0a1038"/><stop offset="1" stop-color="#060713"/></radialGradient>
+ <radialGradient id="lensCore" cx="35%" cy="30%" r="65%"><stop offset="0" stop-color="#4e2d9c"/><stop offset=".32" stop-color="#100b40"/><stop offset=".68" stop-color="#040616"/><stop offset="1" stop-color="#02040b"/></radialGradient>
+ <radialGradient id="glint"><stop offset="0" stop-color="white"/><stop offset=".22" stop-color="#fff3ff"/><stop offset=".55" stop-color="#fb89ed" stop-opacity=".8"/><stop offset="1" stop-color="#fe8bea" stop-opacity="0"/></radialGradient>
+ <filter id="petalGlow" x="-35%" y="-30%" width="170%" height="160%"><feGaussianBlur stdDeviation="15"/></filter>
+ <filter id="softBloom" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="10"/></filter>
+ <filter id="bokeh" x="-150%" y="-150%" width="400%" height="400%"><feGaussianBlur stdDeviation="12"/></filter>
+ <radialGradient id="discFill" cx="38%" cy="30%" r="75%"><stop offset="0" stop-color="#7a2bb8"/><stop offset=".3" stop-color="#3a1273"/><stop offset=".7" stop-color="#150a42"/><stop offset="1" stop-color="#06041a"/></radialGradient> <linearGradient id="playFill" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.45" stop-color="#f6c4ec"/><stop offset="1" stop-color="#e56fd0"/></linearGradient></defs>
+<g id="flower-petals" inkscape:groupmode="layer" inkscape:label="Editable petals" data-layer="Petals — 5 individually editable groups">
+<g id="petal-1" inkscape:label="Petal 1 — upper pink" data-layer="Petal 1 — upper pink" transform="translate(512 510) rotate(0)">
+       <path id="petal-1-glow" d="M -83 -2 C -111 -79 -167 -174 -152 -266 C -136 -377 -54 -448 37 -470 C 125 -380 154 -288 126 -190 C 107 -111 40 -49 -83 -2 Z" fill="#c22fd0" opacity=".41" filter="url(#petalGlow)"/>
+       <path id="petal-1-main" d="M -83 -2 C -111 -79 -167 -174 -152 -266 C -136 -377 -54 -448 37 -470 C 125 -380 154 -288 126 -190 C 107 -111 40 -49 -83 -2 Z" fill="url(#petalPink)" stroke="url(#rim)" stroke-width="4.5" stroke-linejoin="round"/>
+       <path id="petal-1-root-shading" d="M -83 -2 C -111 -79 -167 -174 -152 -266 C -136 -377 -54 -448 37 -470 C 125 -380 154 -288 126 -190 C 107 -111 40 -49 -83 -2 Z" fill="url(#petalRootShade)"/>
+       <path id="petal-1-highlight" d="M -116 -229 C -113 -317 -50 -417 35 -457 C 20 -394 17 -337 -7 -273 C -26 -219 -68 -154 -86 -114 C -98 -153 -111 -201 -116 -229 Z" fill="url(#shine)" opacity=".70"/>
+       <path id="petal-1-vein-1" d="M 37 -450 C 41 -353 10 -249 -52 -117" fill="none" stroke="white" stroke-width="3.8" stroke-linecap="round" opacity=".25"/>
+       <path id="petal-1-vein-2" d="M 71 -400 C 105 -313 82 -216 23 -131" fill="none" stroke="white" stroke-width="2.7" stroke-linecap="round" opacity=".16"/>
+       <path id="petal-1-swirl-cut" d="M -84 -1 C -57 -32 -88 -68 -120 -141 C -94 -83 -33 -32 -8 -14 C 16 0 34 18 42 41 C -12 32 -59 15 -84 -1 Z" fill="#09051f" opacity=".94"/>
+       <circle cx="-52" cy="-334" r="3.2" fill="#fff3fe" opacity=".60"/><circle cx="22" cy="-386" r="2.8" fill="#fff3fe" opacity=".60"/><circle cx="18" cy="-214" r="1.9" fill="#fff3fe" opacity=".60"/>
+       <path d="M 25 -173 Q 52 -210 65 -252" stroke="#4B046E" opacity=".75" stroke-width="4" fill="none"/>
+      <ellipse cx="68" cy="-260" rx="10" ry="21" transform="rotate(26 68 -260)" fill="#6a1480" opacity=".83"/>
+      <path d="M 25 -165 Q 10 -223 7 -270" stroke="#4B046E" opacity=".70" stroke-width="3.6" fill="none"/>
+      <ellipse cx="6" cy="-279" rx="10" ry="19" transform="rotate(-10 6 -279)" fill="#6a1480" opacity=".80"/>
+     </g>
+<g id="petal-2" inkscape:label="Petal 2 — right rose" data-layer="Petal 2 — right rose" transform="translate(512 510) rotate(72)">
+       <path id="petal-2-glow" d="M -83 -2 C -111 -79 -167 -174 -152 -266 C -136 -377 -54 -448 37 -470 C 125 -380 154 -288 126 -190 C 107 -111 40 -49 -83 -2 Z" fill="#c22fd0" opacity=".41" filter="url(#petalGlow)"/>
+       <path id="petal-2-main" d="M -83 -2 C -111 -79 -167 -174 -152 -266 C -136 -377 -54 -448 37 -470 C 125 -380 154 -288 126 -190 C 107 -111 40 -49 -83 -2 Z" fill="url(#petalRose)" stroke="url(#rim)" stroke-width="4.5" stroke-linejoin="round"/>
+       <path id="petal-2-root-shading" d="M -83 -2 C -111 -79 -167 -174 -152 -266 C -136 -377 -54 -448 37 -470 C 125 -380 154 -288 126 -190 C 107 -111 40 -49 -83 -2 Z" fill="url(#petalRootShade)"/>
+       <path id="petal-2-highlight" d="M -116 -229 C -113 -317 -50 -417 35 -457 C 20 -394 17 -337 -7 -273 C -26 -219 -68 -154 -86 -114 C -98 -153 -111 -201 -116 -229 Z" fill="url(#shine)" opacity=".70"/>
+       <path id="petal-2-vein-1" d="M 37 -450 C 41 -353 10 -249 -52 -117" fill="none" stroke="white" stroke-width="3.8" stroke-linecap="round" opacity=".25"/>
+       <path id="petal-2-vein-2" d="M 71 -400 C 105 -313 82 -216 23 -131" fill="none" stroke="white" stroke-width="2.7" stroke-linecap="round" opacity=".16"/>
+       <path id="petal-2-swirl-cut" d="M -84 -1 C -57 -32 -88 -68 -120 -141 C -94 -83 -33 -32 -8 -14 C 16 0 34 18 42 41 C -12 32 -59 15 -84 -1 Z" fill="#09051f" opacity=".94"/>
+       <circle cx="-52" cy="-334" r="3.2" fill="#fff3fe" opacity=".60"/><circle cx="77" cy="-254" r="2.6" fill="#fff3fe" opacity=".60"/><circle cx="18" cy="-214" r="1.9" fill="#fff3fe" opacity=".60"/>
+       <path d="M 25 -173 Q 52 -210 65 -252" stroke="#4B046E" opacity=".75" stroke-width="4" fill="none"/>
+      <ellipse cx="68" cy="-260" rx="10" ry="21" transform="rotate(26 68 -260)" fill="#6a1480" opacity=".83"/>
+      <path d="M 25 -165 Q 10 -223 7 -270" stroke="#4B046E" opacity=".70" stroke-width="3.6" fill="none"/>
+      <ellipse cx="6" cy="-279" rx="10" ry="19" transform="rotate(-10 6 -279)" fill="#6a1480" opacity=".80"/>
+     </g>
+<g id="petal-3" inkscape:label="Petal 3 — lower-right lilac" data-layer="Petal 3 — lower-right lilac" transform="translate(512 510) rotate(144)">
+       <path id="petal-3-glow" d="M -83 -2 C -111 -79 -167 -174 -152 -266 C -136 -377 -54 -448 37 -470 C 125 -380 154 -288 126 -190 C 107 -111 40 -49 -83 -2 Z" fill="#c22fd0" opacity=".41" filter="url(#petalGlow)"/>
+       <path id="petal-3-main" d="M -83 -2 C -111 -79 -167 -174 -152 -266 C -136 -377 -54 -448 37 -470 C 125 -380 154 -288 126 -190 C 107 -111 40 -49 -83 -2 Z" fill="url(#petalLilac)" stroke="url(#rim)" stroke-width="4.5" stroke-linejoin="round"/>
+       <path id="petal-3-root-shading" d="M -83 -2 C -111 -79 -167 -174 -152 -266 C -136 -377 -54 -448 37 -470 C 125 -380 154 -288 126 -190 C 107 -111 40 -49 -83 -2 Z" fill="url(#petalRootShade)"/>
+       <path id="petal-3-highlight" d="M -116 -229 C -113 -317 -50 -417 35 -457 C 20 -394 17 -337 -7 -273 C -26 -219 -68 -154 -86 -114 C -98 -153 -111 -201 -116 -229 Z" fill="url(#shine)" opacity=".70"/>
+       <path id="petal-3-vein-1" d="M 37 -450 C 41 -353 10 -249 -52 -117" fill="none" stroke="white" stroke-width="3.8" stroke-linecap="round" opacity=".25"/>
+       <path id="petal-3-vein-2" d="M 71 -400 C 105 -313 82 -216 23 -131" fill="none" stroke="white" stroke-width="2.7" stroke-linecap="round" opacity=".16"/>
+       <path id="petal-3-swirl-cut" d="M -84 -1 C -57 -32 -88 -68 -120 -141 C -94 -83 -33 -32 -8 -14 C 16 0 34 18 42 41 C -12 32 -59 15 -84 -1 Z" fill="#09051f" opacity=".94"/>
+       <circle cx="22" cy="-386" r="2.8" fill="#fff3fe" opacity=".60"/><circle cx="77" cy="-254" r="2.6" fill="#fff3fe" opacity=".60"/>
+       
+     </g>
+<g id="petal-4" inkscape:label="Petal 4 — lower-left violet" data-layer="Petal 4 — lower-left violet" transform="translate(512 510) rotate(216)">
+       <path id="petal-4-glow" d="M -83 -2 C -111 -79 -167 -174 -152 -266 C -136 -377 -54 -448 37 -470 C 125 -380 154 -288 126 -190 C 107 -111 40 -49 -83 -2 Z" fill="#c22fd0" opacity=".41" filter="url(#petalGlow)"/>
+       <path id="petal-4-main" d="M -83 -2 C -111 -79 -167 -174 -152 -266 C -136 -377 -54 -448 37 -470 C 125 -380 154 -288 126 -190 C 107 -111 40 -49 -83 -2 Z" fill="url(#petalViolet)" stroke="url(#rim)" stroke-width="4.5" stroke-linejoin="round"/>
+       <path id="petal-4-root-shading" d="M -83 -2 C -111 -79 -167 -174 -152 -266 C -136 -377 -54 -448 37 -470 C 125 -380 154 -288 126 -190 C 107 -111 40 -49 -83 -2 Z" fill="url(#petalRootShade)"/>
+       <path id="petal-4-highlight" d="M -116 -229 C -113 -317 -50 -417 35 -457 C 20 -394 17 -337 -7 -273 C -26 -219 -68 -154 -86 -114 C -98 -153 -111 -201 -116 -229 Z" fill="url(#shine)" opacity=".70"/>
+       <path id="petal-4-vein-1" d="M 37 -450 C 41 -353 10 -249 -52 -117" fill="none" stroke="white" stroke-width="3.8" stroke-linecap="round" opacity=".25"/>
+       <path id="petal-4-vein-2" d="M 71 -400 C 105 -313 82 -216 23 -131" fill="none" stroke="white" stroke-width="2.7" stroke-linecap="round" opacity=".16"/>
+       <path id="petal-4-swirl-cut" d="M -84 -1 C -57 -32 -88 -68 -120 -141 C -94 -83 -33 -32 -8 -14 C 16 0 34 18 42 41 C -12 32 -59 15 -84 -1 Z" fill="#09051f" opacity=".94"/>
+       <circle cx="-52" cy="-334" r="3.2" fill="#fff3fe" opacity=".60"/><circle cx="22" cy="-386" r="2.8" fill="#fff3fe" opacity=".60"/><circle cx="18" cy="-214" r="1.9" fill="#fff3fe" opacity=".60"/>
+       
+     </g>
+<g id="petal-5" inkscape:label="Petal 5 — left magenta" data-layer="Petal 5 — left magenta" transform="translate(512 510) rotate(288)">
+       <path id="petal-5-glow" d="M -83 -2 C -111 -79 -167 -174 -152 -266 C -136 -377 -54 -448 37 -470 C 125 -380 154 -288 126 -190 C 107 -111 40 -49 -83 -2 Z" fill="#c22fd0" opacity=".41" filter="url(#petalGlow)"/>
+       <path id="petal-5-main" d="M -83 -2 C -111 -79 -167 -174 -152 -266 C -136 -377 -54 -448 37 -470 C 125 -380 154 -288 126 -190 C 107 -111 40 -49 -83 -2 Z" fill="url(#petalMagenta)" stroke="url(#rim)" stroke-width="4.5" stroke-linejoin="round"/>
+       <path id="petal-5-root-shading" d="M -83 -2 C -111 -79 -167 -174 -152 -266 C -136 -377 -54 -448 37 -470 C 125 -380 154 -288 126 -190 C 107 -111 40 -49 -83 -2 Z" fill="url(#petalRootShade)"/>
+       <path id="petal-5-highlight" d="M -116 -229 C -113 -317 -50 -417 35 -457 C 20 -394 17 -337 -7 -273 C -26 -219 -68 -154 -86 -114 C -98 -153 -111 -201 -116 -229 Z" fill="url(#shine)" opacity=".70"/>
+       <path id="petal-5-vein-1" d="M 37 -450 C 41 -353 10 -249 -52 -117" fill="none" stroke="white" stroke-width="3.8" stroke-linecap="round" opacity=".25"/>
+       <path id="petal-5-vein-2" d="M 71 -400 C 105 -313 82 -216 23 -131" fill="none" stroke="white" stroke-width="2.7" stroke-linecap="round" opacity=".16"/>
+       <path id="petal-5-swirl-cut" d="M -84 -1 C -57 -32 -88 -68 -120 -141 C -94 -83 -33 -32 -8 -14 C 16 0 34 18 42 41 C -12 32 -59 15 -84 -1 Z" fill="#09051f" opacity=".94"/>
+       <circle cx="-52" cy="-334" r="3.2" fill="#fff3fe" opacity=".60"/><circle cx="77" cy="-254" r="2.6" fill="#fff3fe" opacity=".60"/><circle cx="18" cy="-214" r="1.9" fill="#fff3fe" opacity=".60"/>
+       
+     </g>
+</g>
+<g id="play-button"><g id="play_disc"><circle cx="512" cy="510" r="150" fill="#060413" opacity=".84"/><circle cx="512" cy="510" r="146" fill="none" stroke="#c22fd0" stroke-width="14" opacity=".5" filter="url(#softBloom)"/><circle cx="512" cy="510" r="138" fill="url(#discFill)" stroke="#170929" stroke-width="10"/><circle cx="512" cy="510" r="129" fill="none" stroke="url(#rim)" stroke-width="6" opacity=".85"/></g><g id="play_triangle"><path d="M 486.9 442.9 L 573.3 510.0 L 486.9 577.1 Z" fill="#c22fd0" stroke="#c22fd0" stroke-width="43.2" stroke-linejoin="round" opacity=".5" filter="url(#softBloom)"/><path d="M 486.9 442.9 L 573.3 510.0 L 486.9 577.1 Z" fill="url(#playFill)" stroke="url(#playFill)" stroke-width="29.2" stroke-linejoin="round"/></g></g>
+<g id="decorations" inkscape:groupmode="layer" inkscape:label="Decorative accents" data-layer="Decorative accents — hide/delete as needed">
+ <g id="accent-right-leaf" transform="translate(897 314) rotate(23)"><path d="M 0 0 C -18 -39 -20 -78 12 -103 C 36 -65 28 -27 0 0 Z" fill="url(#petalRose)" stroke="#ec8fd6" stroke-width="2" opacity=".80"/></g>
+ <g id="accent-left-leaf" transform="translate(134 553) rotate(-48)"><path d="M 0 0 C -17 -30 -9 -61 8 -82 C 37 -54 21 -15 0 0 Z" fill="url(#petalLilac)" opacity=".78"/></g>
+ <path id="accent-sparkle-top" d="M 781 177 L 789 197 L 809 205 L 789 213 L 781 233 L 773 213 L 753 205 L 773 197 Z" fill="#ec8fd6" opacity=".85"/>
+ <circle id="accent-sparkle-left" cx="146" cy="324" r="4" fill="#ffe6ff"/>
+ <circle id="accent-sparkle-right" cx="887" cy="645" r="5" fill="#ec8fd6"/>
+ </g>
+</svg>
