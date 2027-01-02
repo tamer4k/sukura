@@ -6,6 +6,8 @@
 <title>Filters · Sukura Pix</title>
 <link rel="icon" href="../../../assets/logo-pix.svg">
 <link rel="stylesheet" href="../../../assets/site.css">
+<link rel="stylesheet" href="../../../assets/filters.css">
+<script defer src="../../../assets/filters.js"></script>
 <link rel="alternate" hreflang="en" href="../../../en/pix/filters/">
 </head>
 <body id="page-top" class="pix">
@@ -13,25 +15,64 @@
   <a class="brand" href="../../../en/index.html"><svg class="petals" viewBox="0 0 32 32" aria-hidden="true"><defs><linearGradient id="pg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffd1f3"/><stop offset=".55" stop-color="#fd70ed"/><stop offset="1" stop-color="#7b48e8"/></linearGradient></defs><g fill="url(#pg)"><ellipse cx="16" cy="8.5" rx="5.2" ry="7.5" transform="rotate(0 16 16)"/><ellipse cx="16" cy="8.5" rx="5.2" ry="7.5" transform="rotate(72 16 16)"/><ellipse cx="16" cy="8.5" rx="5.2" ry="7.5" transform="rotate(144 16 16)"/><ellipse cx="16" cy="8.5" rx="5.2" ry="7.5" transform="rotate(216 16 16)"/><ellipse cx="16" cy="8.5" rx="5.2" ry="7.5" transform="rotate(288 16 16)"/></g><circle cx="16" cy="16" r="3.2" fill="#fff3fe"/></svg>Sukura</a>
   <nav class="nav" aria-label="Main"><a href="../../../en/index.html">Home</a><a class="on" href="../../../en/pix/index.html"><img alt="" class="mark" src="../../../assets/logo-pix.svg"><span>Sukura </span>Pix</a><a href="../../../en/video/index.html"><img alt="" class="mark" src="../../../assets/logo-video.svg"><span>Sukura </span>Video</a><a href="../../../en/sound/index.html"><img alt="" class="mark" src="../../../assets/logo-sound.svg"><span>Sukura </span>Sound</a></nav><a class="trust" aria-label="Privacy" href="../../../en/pix/privacy/index.html"><svg class="line" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" aria-hidden="true"><path d="M12 2q4 3 9 3v6q0 7-9 11Q3 18 3 11V5q5 0 9-3Z"/><path d="m8 12 3 3 5-6"/></svg><span>Privacy</span></a>
 </div></header>
-<main class="wrap" id="main">
-<div class="crumbs"><a href="../../index.html">Home</a><i>›</i><a href="../index.html">Sukura Pix</a><i>›</i>Look<i>›</i>Filters</div>
-<div class="guide">
-  <article>
-    <h1>Filters</h1>
-    <p class="lead">47 filters in seven groups, each drawn on your own photo, with a strength slider and a before-and-after line.</p>
-    <ol class="steps"><li>Open a photo, then tap <b>Filters</b> in the <b>Look</b> group under the picture.</li><li>Swipe through the groups. Each tile shows your photo with that filter.</li><li>Tap a filter to try it, and move <b>Strength</b> to make it lighter or stronger.</li><li>Drag the white line across the picture to compare before and after.</li><li>Tap <span class=kbd>✓</span> to keep it. Swiping down or Back drops the change, with <b>Restore</b> if you change your mind.</li></ol>
-    <div class="tip"><b>Crowned filters.</b> Try any of them for free. Keeping one asks for Sukura Pix Pro, or a short ad you choose to watch.</div><div class="tip"><b>Your own order.</b> Hold a filter and drag it along its group. <b>First order</b>, at the end of the row, puts them back.</div><div class="tip"><b>My filters.</b> At the end of the list, add your own looks from .cube files (up to 12).</div>
-    <div class="next"><a href="../index.html"><small>← Previous</small>Crop</a><a href="../index.html"><small>Next →</small>Adjust</a></div>
-  </article>
-  <aside class="side"><div class="phone" aria-hidden="true"><div class="screen">
-  <div class="bar"><span>9:41</span><span>● ● ●</span></div>
-  <div class="pic"><span class="handle">⇆</span></div>
-  <div class="panel"><div class="head"><span>‹</span>Filters<span>↺ ✓</span></div>
-    <div class="groups"><i class="on">Natural</i><i class="">Portrait</i><i class="">Film</i><i class="">Mood</i></div><div class="thumbs"><div class="" style="--f:none">None</div><div class="" style="--f:saturate(1.15) brightness(1.06)">Soft Clear</div><div class="on" style="--f:saturate(1.6) contrast(1.1)">Vivid</div><div class="" style="--f:sepia(.45) saturate(1.3)">Golden</div><div class="" style="--f:sepia(.7) contrast(.9)">Retro</div></div>
-    <div class="pill"><b>Strength</b><div class="track"></div><span>70</span></div></div>
-</div></div><p class="caption">The Filters panel (a sketch: your own photo shows here).</p></aside>
-</div>
-</main>
+
+<div class="studio-aura" aria-hidden="true"></div><main class="wrap studio" id="main">
+ <div class="crumbs"><a href="../../index.html">Home</a><i>›</i><a href="../index.html">Sukura Pix</a><i>›</i>Look<i>›</i>Filters</div>
+ <div class="studio-head">
+   <h1><img alt="" src="../../../assets/pix-tools/filters.webp"><span>Photo <em>filters</em></span></h1>
+   <button id="pick"><img alt="" src="../../../assets/pix-tools/photo-picker.webp"><span>Try your <span>own </span>photo</span></button>
+   <input type="file" id="image-file" aria-label="Choose a photo" accept="image/jpeg,image/png,image/webp,image/avif" hidden>
+ </div>
+ <noscript><p>Enable JavaScript to try filters here, or follow the steps below in Sukura Pix.</p></noscript>
+ <div class="studio-grid">
+  <div class="preview-col">
+   <div class="screening">
+    <div class="comparison">
+     <img class="original" alt="Cherry blossom portrait" src="../../../assets/preview/pix-portrait-06.webp">
+     <div class="clipped"><div class="grade"><img src="../../../assets/preview/pix-portrait-06.webp" alt=""></div></div>
+     <div class="labels"><b>Before</b><b>After</b></div>
+     <div class="splitline"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8.5 7 3.5 12l5 5M15.5 7l5 5-5 5"/></svg></span></div>
+     <input id="compare" type="range" min="0" max="100" value="44" aria-label="Before and after comparison">
+     <button id="expand" aria-label="Enlarge comparison" title="Enlarge comparison"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9V4h5m6 0h5v5M4 15v5h5m6 0h5v-5"/></svg></button>
+    </div>
+    <div class="source-row">
+     <div class="samples" role="group" aria-label="Sample photos"><button aria-label="Cherry blossoms" aria-pressed="true"><img alt="" src="../../../assets/preview/pix-portrait-06.webp"></button>
+     <button aria-label="Lavender" aria-pressed="false"><img alt="" src="../../../assets/preview/pix-portrait-02.webp"></button>
+     <button aria-label="Autumn" aria-pressed="false"><img alt="" src="../../../assets/preview/pix-portrait-04.webp"></button></div>
+     <span id="hint"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 7l-5 5 5 5m8-10 5 5-5 5M12 3v18"/></svg> Drag to compare</span>
+    </div>
+   </div>
+   <div role="status" id="file-notice"></div>
+  </div>
+  <div class="desk">
+   <div class="choice">
+     <img alt="" src="../../../assets/pix-tools/adjust.webp">
+     <div><small>ACTIVE FILTER</small><h2 aria-live="polite" id="chosen">Golden Hour</h2></div>
+     <button id="reset"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5v6h6M4 11a8 8 0 1 1 1.7 6.5"/></svg>Reset</button>
+   </div>
+   <div class="strength-row"><label for="strength">Strength</label><output for="strength" id="amount">80%</output></div>
+   <div class="fader"><i></i><input id="strength" aria-label="Strength" type="range" min="0" max="100" value="80"></div>
+   <div class="groups" role="group" aria-label="Filter categories"><button aria-pressed="true">All</button>
+     <button aria-pressed="false">Natural</button>
+     <button aria-pressed="false">Warm</button>
+     <button aria-pressed="false">Mood</button></div>
+   <div id="options" role="group" aria-label="Try a filter"></div>
+  </div>
+ </div>
+ <div class="fine"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 10h12q2 0 2 2v7q0 2-2 2H6q-2 0-2-2v-7q0-2 2-2M8 10V7a4 4 0 0 1 8 0v3M12 14v3"/></svg><span>Your photo stays on this device. These 12 previews approximate the filters in Sukura Pix.</span></div>
+ <section class="learn">
+  <div><h2>How to use filters <em>in Pix</em></h2>
+   <p>Explore 47 filters across seven groups in the app.</p><ol class="steps"><li>Open a photo, then tap <b>Filters</b> in the <b>Look</b> group under the picture.</li>
+     <li>Swipe through the groups. Each tile shows your photo with that filter.</li>
+     <li>Tap a filter to try it, and move <b>Strength</b> to make it lighter or stronger.</li>
+     <li>Drag the white line across the picture to compare before and after.</li>
+     <li>Tap <span class=kbd>✓</span> to keep it. Swiping down or Back drops the change, with <b>Restore</b> if you change your mind.</li></ol></div>
+  <div class="advice"><details open><summary><img alt="" src="../../../assets/pix-tools/pro.webp">Crowned filters<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><p> Try any of them for free. Keeping one asks for Sukura Pix Pro, or a short ad you choose to watch.</p></details>
+    <details><summary><img alt="" src="../../../assets/pix-tools/styles.webp">Your own order<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><p> Hold a filter and drag it along its group. <b>First order</b>, at the end of the row, puts them back.</p></details>
+    <details><summary><img alt="" src="../../../assets/pix-tools/add.webp">My filters<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><p> At the end of the list, add your own looks from .cube files (up to 12).</p></details></div>
+ </section>
+ <div class="next"><a href="../index.html#crop"><img alt="" src="../../../assets/pix-tools/crop.webp"><span><small>← Previous</small>Crop</span></a><a href="../index.html#adjust"><span><small>Next →</small>Adjust</span><img alt="" src="../../../assets/pix-tools/adjust.webp"></a></div>
+</main><dialog id="zoom-shot" aria-label="Expanded before and after comparison"></dialog>
 <footer class="sakura-end" id="footer">
   <div class="orchard" aria-hidden="true">
     <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
