@@ -74,5 +74,16 @@
     updateTools();
     section.scrollIntoView({ block: 'start' });
   });
+  // The filter guide links directly to the adjacent tools in this list.
+  function openGuideTool() {
+    const tool = location.hash.slice(1);
+    if (tool !== 'crop' && tool !== 'adjust') return;
+    search.value = tool;
+    updateTools();
+    section.scrollIntoView({ block: 'start', behavior: 'instant' });
+  }
+
   updateTools();
+  window.addEventListener('hashchange', openGuideTool);
+  openGuideTool();
 })();
