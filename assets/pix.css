@@ -153,3 +153,8 @@ a.feature:hover{text-decoration:none;border-color:#f390ca}
  @media(hover:hover){.feature:hover img{transform:rotate(-5deg) scale(1.09)}
 .cats button:hover,.looks button:hover,.jump:hover{transform:translateY(-3px);border-color:#ff9fdb88}}
 }
+
+/* Leave the tool search and categories visible above linked cards. */
+#pix-tools .feature[id]{scroll-margin-top:min(30vh,185px)}
+@media(max-width:1040px){#pix-tools .feature[id]{scroll-margin-top:min(35vh,235px)}}
+@media(max-width:700px){#pix-tools .feature[id]{scroll-margin-top:min(40vh,325px)}}
