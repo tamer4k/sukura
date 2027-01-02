@@ -6,25 +6,290 @@
 <title>Sukura Pix: Photo editor</title>
 <link rel="icon" href="../../assets/logo-pix.svg">
 <link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/pix.css">
 <link rel="alternate" hreflang="en" href="../../en/pix/">
 </head>
-<body class="pix">
+<body class="pix petal-pix">
 <a class="skip" href="#main">Skip to content</a><header class="top"><div class="wrap">
   <a class="brand" href="../../en/index.html"><svg class="petals" viewBox="0 0 32 32" aria-hidden="true"><defs><linearGradient id="pg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffd1f3"/><stop offset=".55" stop-color="#fd70ed"/><stop offset="1" stop-color="#7b48e8"/></linearGradient></defs><g fill="url(#pg)"><ellipse cx="16" cy="8.5" rx="5.2" ry="7.5" transform="rotate(0 16 16)"/><ellipse cx="16" cy="8.5" rx="5.2" ry="7.5" transform="rotate(72 16 16)"/><ellipse cx="16" cy="8.5" rx="5.2" ry="7.5" transform="rotate(144 16 16)"/><ellipse cx="16" cy="8.5" rx="5.2" ry="7.5" transform="rotate(216 16 16)"/><ellipse cx="16" cy="8.5" rx="5.2" ry="7.5" transform="rotate(288 16 16)"/></g><circle cx="16" cy="16" r="3.2" fill="#fff3fe"/></svg>Sukura</a>
   <nav class="nav" aria-label="Main"><a href="../../en/index.html">Home</a><a class="on" aria-current="page" href="../../en/pix/index.html"><img alt="" class="mark" src="../../assets/logo-pix.svg"><span>Sukura </span>Pix</a><a href="../../en/video/index.html"><img alt="" class="mark" src="../../assets/logo-video.svg"><span>Sukura </span>Video</a><a href="../../en/sound/index.html"><img alt="" class="mark" src="../../assets/logo-sound.svg"><span>Sukura </span>Sound</a></nav><a class="trust" aria-label="Privacy" href="../../en/pix/privacy/index.html"><svg class="line" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" aria-hidden="true"><path d="M12 2q4 3 9 3v6q0 7-9 11Q3 18 3 11V5q5 0 9-3Z"/><path d="m8 12 3 3 5-6"/></svg><span>Privacy</span></a>
 </div></header>
+<div class="garden" aria-hidden="true"></div>
 <main class="wrap" id="main">
-<section class="apphero">
+  <section class="canvas">
+    <div class="pitch">
+      <div class="app-name">
+        <img src="../../assets/logo-pix.svg" alt=""><span>Photo editor for Android</span>
+      </div>
+      <h1>Sukura <em>Pix</em></h1>
+      <p>Bring your photos to life with 47 filters, 3D makeup and AI editing tools.</p>
+      <div class="actions">
+        <a class="store" target="_blank" rel="noopener" href="https://play.google.com/store/apps/details?id=com.sukura.photo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 5 3.5z" fill="#fff"/></svg><span><small>Get it on</small><b>Google Play</b></span></a>
+        <a class="jump" href="#pix-tools">Explore tools <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v16m-6-6 6 6 6-6"/></svg></a>
+      </div>
+      <ul class="perks">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l4 4L19 6"/></svg>No account</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l4 4L19 6"/></svg>No permissions</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l4 4L19 6"/></svg>Works offline</li>
+      </ul>
+    </div>
+    <div class="lab" role="group" aria-label="Interactive photo effects demo">
+      <div class="pix-compare" data-look="0">
+        <img class="after" alt="Blossom portrait" src="../../assets/preview/pix-portrait-06.webp">
+        <div class="before">
+          <img alt="" src="../../assets/preview/pix-portrait-06.webp">
+        </div><span class="badge left">Before</span><span class="badge right">After</span>
+        <div class="divider" aria-hidden="true"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 7l-5 5 5 5m6-10 5 5-5 5"/></svg></span>
+        </div>
+        <input id="compare" type="range" min="0" max="100" value="44" aria-label="Drag to compare before and after">
+      </div>
+      <img alt="" class="deco cam" src="../../assets/pix-tools/camera.webp">
+      <img alt="" class="deco wand" src="../../assets/pix-tools/enhance.webp">
+      <div class="looks" role="group" aria-label="Sample effects">
+        <button type="button" data-description="Blossom portrait" aria-pressed="true">
+        <img alt="" src="../../assets/preview/pix-portrait-06.webp">Colorize</button>
+        <button type="button" data-description="Outdoor portrait" aria-pressed="false">
+        <img alt="" src="../../assets/preview/pix-portrait-02.webp">Light</button>
+        <button type="button" data-description="Autumn portrait" aria-pressed="false">
+        <img alt="" src="../../assets/preview/pix-portrait-04.webp">Film</button>
+      </div>
+    </div>
+    <div aria-hidden="true" class="spray"><i class="petal"></i><i class="petal"></i><i class="petal"></i><i class="petal"></i><i class="petal"></i>
+    </div>
+  </section>
+  <section id="pix-tools">
+    <div class="tool-header">
+      <h2>Explore the <em>tools</em></h2>
+      <label><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.8"/><path d="M16 16l5 5"/></svg>
+      <input type="search" aria-controls="pix-results" aria-label="Search tools" placeholder="Search 25 tools"></label>
+    </div>
+    <div class="cats" role="group" aria-label="Tool categories">
+      <button type="button" data-category="highlights" aria-pressed="true">
+      <img alt="" src="../../assets/pix-tools/pro.webp">Highlights</button>
+      <button type="button" data-category="look" aria-pressed="false">
+      <img alt="" src="../../assets/pix-tools/look.webp">Look</button>
+      <button type="button" data-category="people" aria-pressed="false">
+      <img alt="" src="../../assets/pix-tools/people.webp">People</button>
+      <button type="button" data-category="magic" aria-pressed="false">
+      <img alt="" src="../../assets/pix-tools/magic.webp">Magic</button>
+      <button type="button" data-category="add" aria-pressed="false">
+      <img alt="" src="../../assets/pix-tools/add.webp">Add</button>
+      <button type="button" data-category="save" aria-pressed="false">
+      <img alt="" src="../../assets/pix-tools/collage.webp">Start &amp; save</button>
+    </div>
+    <div class="toolset" id="pix-results">
+      <div class="feature" data-category="look">
+        <img alt="" src="../../assets/pix-tools/crop.webp">
+        <div>
+          <h3>Crop</h3>
+          <p>Shapes, straighten, perspective, turn and flip.</p>
+        </div>
+      </div>
+      <a href="filters/index.html" class="feature" data-category="look" data-highlight="0">
+      <img alt="" src="../../assets/pix-tools/filters.webp">
+      <div>
+        <h3>Filters ↗</h3>
+        <p>47 filters in seven groups, each shown on your photo.</p>
+      </div></a>
+      <div class="feature" data-category="look">
+        <img alt="" src="../../assets/pix-tools/adjust.webp">
+        <div>
+          <h3>Adjust</h3>
+          <p>Light, color and detail, with curves and HSL.</p>
+        </div>
+      </div>
+      <div class="feature" data-category="look">
+        <img alt="" src="../../assets/pix-tools/local-adjust.webp">
+        <div>
+          <h3>Local adjust</h3>
+          <p>Brighten or tint one area only.</p>
+        </div>
+      </div>
+      <div class="feature" data-category="look">
+        <img alt="" src="../../assets/pix-tools/styles.webp">
+        <div>
+          <h3>My styles</h3>
+          <p>Save a look and use it on other photos.</p>
+        </div>
+      </div>
+      <div class="feature" data-category="people" data-highlight="1">
+        <img alt="" src="../../assets/pix-tools/face.webp">
+        <div>
+          <h3>Face</h3>
+          <p>Skin, reshape, 3D lashes, eyeliner and makeup.</p>
+        </div>
+      </div>
+      <div class="feature" data-category="people">
+        <img alt="" src="../../assets/pix-tools/body.webp">
+        <div>
+          <h3>Body</h3>
+          <p>Slim or widen each part of the body.</p>
+        </div>
+      </div>
+      <div class="feature" data-category="people" data-highlight="3">
+        <img alt="" src="../../assets/pix-tools/background.webp">
+        <div>
+          <h3>Background</h3>
+          <p>Blur, change or color the background.</p>
+        </div>
+      </div>
+      <div class="feature" data-category="people">
+        <img alt="" src="../../assets/pix-tools/scene.webp">
+        <div>
+          <h3>Scene</h3>
+          <p>New light, sky, haze, neon and lens blur.</p>
+        </div>
+      </div>
+      <div class="feature" data-category="magic" data-highlight="5">
+        <img alt="" src="../../assets/pix-tools/enhance.webp">
+        <div>
+          <h3>Enhance</h3>
+          <p>Make a small or blurry photo sharp.</p>
+        </div>
+      </div>
+      <div class="feature" data-category="magic" data-highlight="2">
+        <img alt="" src="../../assets/pix-tools/remove.webp">
+        <div>
+          <h3>Remove</h3>
+          <p>Paint over something to take it away.</p>
+        </div>
+      </div>
+      <div class="feature" data-category="magic">
+        <img alt="" src="../../assets/pix-tools/colorize.webp">
+        <div>
+          <h3>Colorize</h3>
+          <p>Bring color to black-and-white photos.</p>
+        </div>
+      </div>
+      <div class="feature" data-category="magic">
+        <img alt="" src="../../assets/pix-tools/hide.webp">
+        <div>
+          <h3>Hide</h3>
+          <p>Blur or pixelate faces and plates.</p>
+        </div>
+      </div>
+      <div class="feature" data-category="add" data-highlight="4">
+        <img alt="" src="../../assets/pix-tools/text.webp">
+        <div>
+          <h3>Text</h3>
+          <p>Fonts, colors, designs, curve, behind the person.</p>
+        </div>
+      </div>
+      <div class="feature" data-category="add">
+        <img alt="" src="../../assets/pix-tools/stickers.webp">
+        <div>
+          <h3>Stickers</h3>
+          <p>Stickers and emoji on your photo.</p>
+        </div>
+      </div>
+      <div class="feature" data-category="add">
+        <img alt="" src="../../assets/pix-tools/blend.webp">
+        <div>
+          <h3>Blend</h3>
+          <p>Mix a second photo into the first.</p>
+        </div>
+      </div>
+      <div class="feature" data-category="add">
+        <img alt="" src="../../assets/pix-tools/draw.webp">
+        <div>
+          <h3>Draw</h3>
+          <p>Brushes, neon and shapes with your finger.</p>
+        </div>
+      </div>
+      <div class="feature" data-category="add">
+        <img alt="" src="../../assets/pix-tools/effects.webp">
+        <div>
+          <h3>Effects</h3>
+          <p>46 effects: light, film, nature, party.</p>
+        </div>
+      </div>
+      <div class="feature" data-category="add">
+        <img alt="" src="../../assets/pix-tools/frames.webp">
+        <div>
+          <h3>Frames</h3>
+          <p>Frames around your photo.</p>
+        </div>
+      </div>
+      <div class="feature" data-category="save">
+        <img alt="" src="../../assets/pix-tools/photo-picker.webp">
+        <div>
+          <h3>Photo Picker</h3>
+          <p>Pick a photo with no permission asked.</p>
+        </div>
+      </div>
+      <div class="feature" data-category="save">
+        <img alt="" src="../../assets/pix-tools/camera.webp">
+        <div>
+          <h3>Camera</h3>
+          <p>Take a photo with your phone&#x27;s camera.</p>
+        </div>
+      </div>
+      <div class="feature" data-category="save">
+        <img alt="" src="../../assets/pix-tools/collage.webp">
+        <div>
+          <h3>Collage</h3>
+          <p>Several photos in one layout.</p>
+        </div>
+      </div>
+      <div class="feature" data-category="save">
+        <img alt="" src="../../assets/pix-tools/export.webp">
+        <div>
+          <h3>Export</h3>
+          <p>JPEG, PNG, WebP or HEIC; location removed.</p>
+        </div>
+      </div>
+      <div class="feature" data-category="save">
+        <img alt="" src="../../assets/pix-tools/project.webp">
+        <div>
+          <h3>Project file</h3>
+          <p>Move a photo and its edit to another phone.</p>
+        </div>
+      </div>
+      <div class="feature" data-category="save">
+        <img alt="" src="../../assets/pix-tools/pro.webp">
+        <div>
+          <h3>Sukura Pix Pro</h3>
+          <p>Every crowned item, no ads.</p>
+        </div>
+      </div>
+    </div>
+    <p class="empty" role="status" hidden>No tools found. Try “Face” or “Crop”.</p>
+    <button class="more" aria-controls="pix-results" type="button" aria-expanded="false">Show all 25 tools ↓</button>
+  </section>
+  <section class="band">
+    <div class="privacy-card">
+      <h2>Your privacy, in short</h2>
+      <div class="trio">
+        <div class="tile">
+          <div class="ic"><svg class="line" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" aria-hidden="true"><path d="M12 2q4 3 9 3v6q0 7-9 11Q3 18 3 11V5q5 0 9-3Z"/><path d="m8 12 3 3 5-6"/></svg>
+          </div>
+          <h3>No account</h3>
+          <p>Nothing to sign up for, nothing to log in to.</p>
+        </div>
+        <div class="tile">
+          <div class="ic"><svg class="line" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="3"/><path d="M11 18h2"/></svg>
+          </div>
+          <h3>Stays on your phone</h3>
+          <p>Photos stay on your phone. Location data is removed when saving.</p>
+        </div>
+        <div class="tile">
+          <div class="ic"><svg class="line" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" aria-hidden="true"><rect x="3" y="8" width="18" height="5" rx="1"/><path d="M5 13v8h14v-8M12 8v13M12 8C1 8 6-4 12 8c6-12 11 0 0 0Z"/></svg>
+          </div>
+          <h3>Ads only by choice</h3>
+          <p>Your first save is free. After it, each save asks for a short ad, or Pro with no ads. Items with a crown ask for an ad of their own.</p>
+        </div>
+        <div class="tile">
+          <div class="ic"><svg class="line" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" aria-hidden="true"><path d="M3 9v6m4-9v12m5-15v18m5-14v10m4-7v4"/></svg>
+          </div>
+          <h3>No permissions</h3>
+          <p>Photos come from Android's picker; the camera is your own camera app.</p>
+        </div>
+      </div>
 
-  <div class="intro"><div class="app-name"><img src="../../assets/logo-pix.svg" alt=""><span>Photo editor for Android</span></div><h1>Sukura Pix</h1><p class="tag">Filters, 3D makeup, text and AI tools, right on your phone.</p>
-    <div class="row"><a class="store" target="_blank" rel="noopener" href="https://play.google.com/store/apps/details?id=com.sukura.photo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 5 3.5z" fill="#fff"/></svg><span><small>Get it on</small><b>Google Play</b></span></a><a class="ghost" href="privacy/index.html">Privacy policy</a></div>
-    <ul class="chips"><li>No account</li><li>No permissions</li><li>Works offline</li><li>Location removed when saving</li></ul></div><div class="showcase" role="group" aria-label="Sukura Pix previews"><figure class="frame f0"><img src="../../assets/preview/pix-portrait-06.webp" alt="Blossom portrait"></figure><figure class="frame f1"><img src="../../assets/preview/pix-portrait-02.webp" alt="Outdoor portrait"></figure><figure class="frame f2"><img src="../../assets/preview/pix-portrait-04.webp" alt="Autumn portrait"></figure><div class="picker"><button type="button" aria-pressed="true" aria-label="Show Blossom portrait"></button><button type="button" aria-pressed="false" aria-label="Show Outdoor portrait"></button><button type="button" aria-pressed="false" aria-label="Show Autumn portrait"></button></div></div>
-</section>
-<nav class="tabs"><a class="on" href="./index.html">Features</a><a href="privacy/index.html">Privacy policy</a><a href="../terms/index.html">Terms of use</a></nav>
-<section><h2 class="h2">What you can do</h2><p class="sub">Every tool, grouped as in the app.</p>
-<div class="group" style="--g:#fd70ed"><h3><span class="dot"></span>Look</h3><div class="feats"><div class="feat"><b>Crop</b><span>Shapes, straighten, perspective, turn and flip.</span></div><a class="feat" href="filters/index.html"><b>Filters</b><span>47 filters in seven groups, each shown on your photo.</span></a><div class="feat"><b>Adjust</b><span>Light, color and detail, with curves and HSL.</span></div><div class="feat"><b>Local adjust</b><span>Brighten or tint one area only.</span></div><div class="feat"><b>My styles</b><span>Save a look and use it on other photos.</span></div></div></div><div class="group" style="--g:#d3aef8"><h3><span class="dot"></span>People</h3><div class="feats"><div class="feat"><b>Face</b><span>Skin, reshape, 3D lashes, eyeliner and makeup.</span></div><div class="feat"><b>Body</b><span>Slim or widen each part of the body.</span></div><div class="feat"><b>Background</b><span>Blur, change or color the background.</span></div><div class="feat"><b>Scene</b><span>New light, sky, haze, neon and lens blur.</span></div></div></div><div class="group" style="--g:#5b8cff"><h3><span class="dot"></span>Magic</h3><div class="feats"><div class="feat"><b>Enhance</b><span>Make a small or blurry photo sharp.</span></div><div class="feat"><b>Remove</b><span>Paint over something to take it away.</span></div><div class="feat"><b>Colorize</b><span>Bring color to black-and-white photos.</span></div><div class="feat"><b>Hide</b><span>Blur or pixelate faces and plates.</span></div></div></div><div class="group" style="--g:#ffd84a"><h3><span class="dot"></span>Add</h3><div class="feats"><div class="feat"><b>Text</b><span>Fonts, colors, designs, curve, behind the person.</span></div><div class="feat"><b>Stickers</b><span>Stickers and emoji on your photo.</span></div><div class="feat"><b>Blend</b><span>Mix a second photo into the first.</span></div><div class="feat"><b>Draw</b><span>Brushes, neon and shapes with your finger.</span></div><div class="feat"><b>Effects</b><span>46 effects: light, film, nature, party.</span></div><div class="feat"><b>Frames</b><span>Frames around your photo.</span></div></div></div><div class="group" style="--g:#5be49b"><h3><span class="dot"></span>Start &amp; save</h3><div class="feats"><div class="feat"><b>Photo Picker</b><span>Pick a photo with no permission asked.</span></div><div class="feat"><b>Camera</b><span>Take a photo with your phone&#x27;s camera.</span></div><div class="feat"><b>Collage</b><span>Several photos in one layout.</span></div><div class="feat"><b>Export</b><span>JPEG, PNG, WebP or HEIC; location removed.</span></div><div class="feat"><b>Project file</b><span>Move a photo and its edit to another phone.</span></div><div class="feat"><b>Sukura Pix Pro</b><span>Every crowned item, no ads.</span></div></div></div></section>
-<section class="band"><div class="privacy-card"><h2>Your privacy, in short</h2><div class="trio"><div class="tile"><div class="ic"><svg class="line" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" aria-hidden="true"><path d="M12 2q4 3 9 3v6q0 7-9 11Q3 18 3 11V5q5 0 9-3Z"/><path d="m8 12 3 3 5-6"/></svg></div><h3>No account</h3><p>Nothing to sign up for, nothing to log in to.</p></div><div class="tile"><div class="ic"><svg class="line" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="3"/><path d="M11 18h2"/></svg></div><h3>Stays on your phone</h3><p>Your photos are edited on the phone and never uploaded.</p></div><div class="tile"><div class="ic"><svg class="line" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" aria-hidden="true"><rect x="3" y="8" width="18" height="5" rx="1"/><path d="M5 13v8h14v-8M12 8v13M12 8C1 8 6-4 12 8c6-12 11 0 0 0Z"/></svg></div><h3>Ads only by choice</h3><p>Your first save is free. After it, each save asks for a short ad, or Pro with no ads. Items with a crown ask for an ad of their own.</p></div><div class="tile"><div class="ic"><svg class="line" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" aria-hidden="true"><path d="M3 9v6m4-9v12m5-15v18m5-14v10m4-7v4"/></svg></div><h3>No permissions</h3><p>Photos come from Android's picker; the camera is your own camera app.</p></div></div>
-  <a class="ghost" href="privacy/index.html">Read the full privacy policy →</a></div></section>
+      <a class="ghost" href="privacy/index.html">Read the full privacy policy →</a>
+    </div>
+  </section>
+
 </main>
 <footer><div class="wrap">
   <div class="cols">
@@ -35,5 +300,6 @@
   </div>
   <p class="fine">© 2026 Sukura · Google Play and the Google Play logo are trademarks of Google LLC.</p>
 </div></footer>
-<script src="../../assets/previews.js"></script></body>
+<script src="../../assets/pix.js"></script>
+</body>
 </html>
