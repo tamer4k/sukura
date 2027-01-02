@@ -187,13 +187,6 @@ table.perm th { color: var(--soft); font-weight: 500; font-size: 13px; }
 .h2 { font-size: 26px; font-weight: 600; margin: 0 0 6px; }
 main .sub { color: var(--soft); margin: 0 0 26px; }
 
-/* Footer */
-footer { border-top: 1px solid var(--line); padding: 40px 0 50px; color: var(--soft); font-size: 14px; }
-footer .cols { display: grid; grid-template-columns: 1.4fr repeat(3, 1fr); gap: 24px; }
-footer h4 { color: var(--ink); margin: 0 0 10px; font-weight: 600; font-size: 15px; }
-footer a { display: block; color: var(--soft); padding: 3px 0; }
-footer .fine { margin-top: 30px; font-size: 13px; opacity: .8; }
-
 @media (max-width: 900px) {
   .apps, .trio { grid-template-columns: 1fr; }
   .apphero { grid-template-columns: 1fr; text-align: center; }
@@ -201,7 +194,6 @@ footer .fine { margin-top: 30px; font-size: 13px; opacity: .8; }
   .apphero .row, .chips { justify-content: center; }
   .guide, .policy { grid-template-columns: 1fr; }
   .side, .toc { position: static; }
-  footer .cols { grid-template-columns: 1fr 1fr; }
   .nav a:not(.lang) { display: none; }
 }
 
@@ -297,9 +289,6 @@ a:focus-visible,button:focus-visible{outline:3px solid #ffc7ed;outline-offset:4p
 .tile,.privacy-card .tile{padding:21px;background:linear-gradient(130deg,#ffffff06,#fff0);border-radius:18px}
 .tile .ic{width:44px;height:44px;color:#ffafe3;background:#ff92de18}
 .tile:nth-child(even) .ic{color:#c6aeff;background:#b494ff18}
-footer{background:#0b0810;padding:52px 0 30px}
-footer .brand{width:max-content}footer a:hover{color:white}footer .cols>div:first-child p{max-width:215px}
-footer .fine{padding-top:26px;border-top:1px solid var(--line);font-size:12px}
 .apphero{grid-template-columns:51% 49%;gap:0;min-height:0;padding:34px 0;text-align:left}
 .apphero .intro{padding-right:7%}
 .app-name{color:var(--a2)}
@@ -360,7 +349,6 @@ footer .fine{padding-top:26px;border-top:1px solid var(--line);font-size:12px}
  .tile{padding:17px}.section-title{font-size:28px;gap:16px}
  .policy .short{padding:17px}.policy .short ul{padding-left:17px}
  table.perm{font-size:13px}table.perm th,table.perm td{padding:8px 5px}
- footer .cols{gap:22px}footer{font-size:13px}
 }
 @media(max-width:560px){
  .apps{gap:22px;padding-top:19px}.app{display:flex}.banner{height:158px}.appicon{width:25%;bottom:14%}.portrait,.film{background-size:auto,88% auto;background-position:right 32%}.outline{display:block}.play{left:58%;width:14%}
@@ -419,4 +407,136 @@ header.top{background-color:#110b1b66}
 @media(prefers-reduced-motion:no-preference) and (hover:hover){
   .top .nav .mark{transition:transform .48s ease}
   .top .nav a:hover .mark{transform:translateY(-2px) rotate(-6deg)}
+}
+
+/* Shared Sukura footer */
+.sakura-end{position:relative;isolation:isolate;overflow:hidden;padding:0;border:0;color:#e3daf1;background:radial-gradient(ellipse at 50% -30%,#572783 0,#291540 39%,transparent 73%),#0e0919;font-size:15px;line-height:1.55}
+.sakura-end:before{content:"";position:absolute;inset:0 0 auto;height:1px;background:linear-gradient(90deg,transparent 1%,#ec9ff48a 25%,#ffe4fd 50%,#cb98ffc2 72%,transparent);box-shadow:0 0 16px #cf87ffaa;z-index:1}
+.sakura-end .orchard,.orchard:before,.orchard:after{position:absolute;pointer-events:none}
+.sakura-end .orchard{inset:0;mask-image:linear-gradient(#000 52%,#0007 76%,transparent 99%);z-index:-1;background:radial-gradient(ellipse at 50% 0%,#dda6ff42 0%,transparent 34%),radial-gradient(ellipse at 94% 48%,#8925d730,transparent 45%),radial-gradient(ellipse at 8% 52%,#9943d52a,transparent 45%)}
+.orchard:before,.orchard:after{content:"";top:0;right:0;width:min(64%,1080px);height:100%;background:url(bloom/skyline.webp) right top/cover no-repeat;mask-image:radial-gradient(ellipse 66% 109% at 100% -6%,black 4%,#000e 39%,#0006 67%,transparent 94%);filter:saturate(.94) hue-rotate(-6deg)}
+.orchard:before{right:auto;left:0;transform:scaleX(-1);background-position:right 16%;mask-image:radial-gradient(ellipse 54% 102% at 104% 12%,#000 4%,#000b 49%,transparent 98%);filter:hue-rotate(-23deg)}
+.sakura-end .wrap{padding-top:47px;padding-bottom:24px;position:relative}
+.sakura-end .signature{display:flex;flex-direction:column;align-items:center;text-align:center}
+.sakura-end .signature .brand{display:inline-flex;font-size:40px;font-weight:625;line-height:1.16;gap:12px;letter-spacing:-1.85px;padding:0;color:#fff}
+.sakura-end .signature .petals{width:53px;height:53px;filter:drop-shadow(0 0 17px #fa89ff70)}
+.sakura-end .signature p{color:#e8dff6;margin:12px 0 0;font-size:15px;letter-spacing:.05px;text-shadow:0 1px 5px #1e0e37}
+
+/* App pages and Google Play shortcuts */
+.sakura-end .product-row{display:flex;justify-content:center;align-items:center;max-width:970px;margin:37px auto 38px}
+.sakura-end .destination{position:relative;flex:1;display:grid;grid-template-columns:auto;align-content:center;justify-content:center;--light:#ff95dd}
+.sakura-end .destination:nth-child(2){--light:#ce9cff}
+.sakura-end .destination:nth-child(3){--light:#9cbaff}
+.sakura-end .destination+.destination:before{position:absolute;content:"";top:4%;bottom:4%;left:0;width:1px;background:linear-gradient(transparent,#f5c2ff59 25%,#dcc2ff59 72%,transparent)}
+.sakura-end .product-link{display:flex;align-items:center;color:#fff}
+.sakura-end .product-link:hover{text-decoration:none}
+.sakura-end .product-link b{font-size:21px;font-weight:560;letter-spacing:-.7px;line-height:1.25;align-self:end}
+.sakura-end .product-link img{width:78px;height:78px;display:block;align-self:center;object-fit:contain;filter:drop-shadow(0 7px 10px #0e001c91)}
+.sakura-end .market{width:max-content;display:flex;align-items:center;color:var(--light);font-weight:490;font-size:14px;gap:6px;align-self:start;padding:5px 0 4px;line-height:1.45}
+.sakura-end .market svg{width:16px;height:16px}
+
+/* Policies, terms and back to top */
+.sakura-end .utility{border-top:1px solid #ebcaff26;padding:21px 0 0;display:flex;align-items:center;gap:24px}
+.sakura-end .utility a{display:inline-flex;align-items:center;gap:8px;line-height:1.4;padding:8px 0;color:#e1d7ed;font-size:14px}
+.sakura-end .policies,.sakura-end .legal-links,.sakura-end .policy-title{display:flex;align-items:center}
+.sakura-end .legal-links{gap:26px}
+.sakura-end .policies{gap:20px}
+.sakura-end .policy-title{gap:8px;color:#bfaecf}
+.sakura-end .policy-title svg,.sakura-end .terms svg{width:18px;height:18px;color:#dba3ff}
+.sakura-end .terms:before{content:"";width:1px;height:17px;background:#ffffff30;margin-right:18px}
+.sakura-end .utility .up{margin-left:auto;gap:12px;font-size:13px;padding:0}
+.sakura-end .up svg{width:39px;height:39px;padding:9px;border-radius:50%;border:1px solid #deb1ff66;color:#f8eaff;background:linear-gradient(150deg,#a363db55,#a064fe22);box-shadow:inset 0 2px 6px #ffffff12,0 6px 21px #8f37fb2b}
+.sakura-end .rights{display:flex;gap:8px;color:#ada0bd;font-size:12px;margin:13px 0 0}
+.sakura-end .rights span:first-child:after{content:"·";margin-left:8px}
+.sakura-end a:hover{color:white}
+.sakura-end .up:hover,.sakura-end .market:hover{text-decoration:none}
+.sakura-end .product-link:hover b{color:var(--light)}
+
+/* Decorative petals */
+.sakura-end .orchard i{position:absolute;left:var(--x);top:var(--y);width:var(--w);height:calc(var(--w)*.64);border-radius:100% 2% 100% 17%;background:radial-gradient(ellipse at 20% 14%,#fff5ff,#ffb2e8 44%,#d35cba 91%);box-shadow:0 1px 10px #ffa4e644;opacity:.76;rotate:var(--r)}
+.sakura-end .orchard i:nth-child(1){--x:8%;--y:28%;--w:15px;--r:12deg;--delay:0s;--period:5s}
+.sakura-end .orchard i:nth-child(2){--x:23%;--y:14%;--w:12px;--r:81deg;--delay:-1.7s;--period:6s}
+.sakura-end .orchard i:nth-child(3){--x:14%;--y:60%;--w:17px;--r:3deg;--delay:-3.4s;--period:7s}
+.sakura-end .orchard i:nth-child(4){--x:82%;--y:24%;--w:16px;--r:56deg;--delay:-5.1s;--period:8s}
+.sakura-end .orchard i:nth-child(5){--x:94%;--y:45%;--w:11px;--r:45deg;--delay:-6.8s;--period:9s}
+.sakura-end .orchard i:nth-child(6){--x:72%;--y:10%;--w:10px;--r:98deg;--delay:-8.5s;--period:5s}
+.sakura-end .orchard i:nth-child(7){--x:31%;--y:8%;--w:14px;--r:81deg;--delay:-10.2s;--period:6s}
+.sakura-end .orchard i:nth-child(8){--x:65%;--y:32%;--w:12px;--r:49deg;--delay:-11.9s;--period:7s}
+.sakura-end .orchard i:nth-child(9){--x:89%;--y:74%;--w:14px;--r:23deg;--delay:-13.6s;--period:8s}
+.sakura-end .orchard i:nth-child(10){--x:6%;--y:74%;--w:13px;--r:63deg;--delay:-15.3s;--period:9s}
+.sakura-end .orchard i:nth-child(11){--x:38%;--y:27%;--w:9px;--r:92deg;--delay:-17s;--period:5s}
+.sakura-end .orchard i:nth-child(12){--x:55%;--y:59%;--w:12px;--r:55deg;--delay:-18.7s;--period:6s}
+.sakura-end .orchard i:nth-child(13){--x:29%;--y:62%;--w:12px;--r:84deg;--delay:-20.4s;--period:7s}
+.sakura-end .orchard i:nth-child(14){--x:77%;--y:65%;--w:16px;--r:32deg;--delay:-22.1s;--period:8s}
+.sakura-end .orchard i:nth-child(3n){filter:blur(1.3px)}
+
+@media(prefers-reduced-motion:no-preference){
+ .orchard i{animation:footerSwirl var(--period) ease-in-out infinite alternate;animation-delay:var(--delay)}
+ @keyframes footerSwirl{0%{transform:translate(-5px,-12px) rotate(-12deg)}55%{transform:translate(13px,3px) rotate(23deg)}100%{transform:translate(0,21px) rotate(54deg)}}
+ .sakura-end .product-link img,.sakura-end .up svg,.sakura-end .market svg,.sakura-end .signature .petals{transition:transform .35s ease}
+ .sakura-end .product-link:hover img{transform:translateY(-5px) rotate(-6deg) scale(1.06)}
+ .sakura-end .signature .brand:hover .petals{transform:rotate(36deg)}
+ .sakura-end .market:hover svg{transform:translate(2px,-2px)}
+ .sakura-end .up:hover svg{transform:translateY(-4px)}
+}
+
+@media(min-width:761px){
+ .sakura-end .destination{--art:78px;--gap:18px;min-height:var(--art);grid-template-rows:1fr 1fr}
+ .sakura-end .product-link{position:relative;align-self:end;padding:0 0 0 calc(var(--art) + var(--gap));min-height:calc(var(--art)/2)}
+ .sakura-end .product-link b{padding-bottom:2px}
+ .sakura-end .product-link img{width:var(--art);height:var(--art);position:absolute;top:100%;left:0;translate:0 -50%}
+ .sakura-end .market{margin-left:calc(var(--art) + var(--gap));min-height:32px}
+}
+
+@media(min-width:761px) and (max-width:1120px){
+ .sakura-end .orchard:after,.sakura-end .orchard:before{height:92%;mask-image:radial-gradient(ellipse 66% 94% at 100% -6%,#000 4%,#000c 42%,#0003 72%,transparent 94%)}
+ .sakura-end .destination{--art:62px;--gap:11px}
+}
+
+@media(max-width:1000px){
+ .sakura-end .product-link b{font-size:18px}
+ .sakura-end .legal-links{gap:18px}
+ .sakura-end .policies{gap:14px}
+ .sakura-end .terms:before{margin-right:10px}
+}
+
+@media(max-width:760px){
+ .sakura-end .wrap{padding:42px 18px 22px}
+ .sakura-end .signature .brand{font-size:31px;gap:8px;letter-spacing:-1.2px}
+ .sakura-end .signature .petals{width:42px;height:42px}
+ .sakura-end .signature p{font-size:13px;margin:9px 0 0}
+ .sakura-end .product-row{margin:27px auto 26px;max-width:520px}
+ .sakura-end .destination{justify-items:center}
+ .sakura-end .destination+.destination:before{height:80%;top:12%}
+ .sakura-end .product-link img{width:65px;height:65px;margin-bottom:8px}
+ .sakura-end .product-link b{font-size:clamp(13px,3.8vw,17px);letter-spacing:-.45px}
+ .sakura-end .market{font-size:12px;gap:3px;min-height:36px}
+ .sakura-end .market svg{width:14px;height:14px}
+ .sakura-end .utility{padding-top:15px;gap:12px}
+ .sakura-end .legal-links{display:grid;gap:0}
+ .sakura-end .policies{gap:13px}
+ .sakura-end .terms:before{display:none}
+ .sakura-end .policy-title,.sakura-end .utility a{font-size:13px;gap:6px;min-height:36px}
+ .sakura-end .policy-title svg,.sakura-end .terms svg{width:16px}
+ .sakura-end .up span{display:none}
+ .sakura-end .rights{font-size:11px;display:block;line-height:1.6;margin:11px 0 0}
+ .sakura-end .rights span:first-child:after{margin-right:6px;margin-left:6px}
+ .sakura-end .orchard:after,.sakura-end .orchard:before{width:100%;height:min(46vw,60%);mask-image:radial-gradient(ellipse 39% 98% at 101% -2%,black 0%,#000c 46%,transparent 97%);background-position:right top}
+ .sakura-end .orchard:before{mask-image:radial-gradient(ellipse 32% 88% at 100% -1%,black 0%,#000c 46%,transparent 97%)}
+ .sakura-end .product-link{flex-direction:column;padding:0}
+ .sakura-end .product-link b{align-self:center}
+ .sakura-end .orchard i:nth-child(5){top:63%}
+ .sakura-end .orchard i:nth-child(3){top:63%}
+ .sakura-end .utility .up svg{width:42px;height:42px}
+ .sakura-end .orchard i:nth-child(n+7){display:none}
+ .sakura-end .orchard i{width:calc(.7 * var(--w));height:calc(.45 * var(--w))}
+}
+
+@media(max-width:380px){
+ .sakura-end .wrap{padding-inline:10px}
+ .sakura-end .policy-title,.sakura-end .utility a{font-size:12px}
+ .sakura-end .policies{gap:10px}
+ .sakura-end .utility{gap:4px}
+ .sakura-end .market{font-size:11px}
+ .sakura-end .product-link img{width:56px;height:56px}
 }
