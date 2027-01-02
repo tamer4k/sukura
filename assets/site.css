@@ -393,3 +393,30 @@ footer .fine{padding-top:26px;border-top:1px solid var(--line);font-size:12px}
  .tabs a{font-size:12px;padding-inline:5px}
  .perm{table-layout:fixed;overflow-wrap:anywhere}
 }
+
+/* Shared navigation and app shortcuts */
+header.top{background:linear-gradient(110deg,#110d1bcb,#25132e94);backdrop-filter:blur(24px) saturate(130%);border-color:#ffe8ff1a}
+.top .nav a:not(.lang){display:flex;align-items:center;color:#e3daee}
+.top .nav a.on,.top .nav a:hover{color:#ffb4e2}
+.top .nav span{margin-right:.27em}
+.top .nav .mark{width:26px;margin-right:8px}
+.top .trust{background:#ffffff0b}
+.top .trust:hover{background:#fff2}
+header.top{background-color:#110b1b66}
+@media(max-width:900px){.top .nav .mark{width:22px;margin-right:5px}}
+@media(max-width:700px){.top .trust{background:none}.top .nav span{display:none}}
+@media(max-width:510px){
+  .top .nav{gap:clamp(8px,3.8vw,22px);font-size:11px}
+  .top .nav a:not(.lang){flex-direction:column;gap:3px;padding:5px 0}
+  /* The wordmark links home on narrow screens. */
+  .top .nav a:first-child{display:none}
+  .top .nav a.on:after{bottom:0}
+  .top .nav .mark{width:23px;margin:0}
+  header.top .wrap{height:65px}
+  header.top .brand{font-size:19px}header.top .petals{width:29px}
+  .top .trust{padding:6px}
+}
+@media(prefers-reduced-motion:no-preference) and (hover:hover){
+  .top .nav .mark{transition:transform .48s ease}
+  .top .nav a:hover .mark{transform:translateY(-2px) rotate(-6deg)}
+}
