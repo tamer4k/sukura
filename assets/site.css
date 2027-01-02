@@ -540,3 +540,17 @@ header.top{background-color:#110b1b66}
  .sakura-end .market{font-size:11px}
  .sakura-end .product-link img{width:56px;height:56px}
 }
+
+/* Shared Pro link and navigation spacing */
+.top .nav a.pr-link{color:#ffdc94}
+.top .nav a.pr-link.on:after{background:#ffcf74}
+@media(min-width:701px) and (max-width:1070px){header.top .nav span{display:none}
+}
+@media(max-width:600px){header.top .nav{gap:2.55vw}
+}
+@media(max-width:360px){header.top .wrap{padding-inline:7px}
+header.top .brand{font-size:16px}
+header.top .brand .petals{width:22px}
+.top .trust{padding:3px}
+header.top .nav{gap:2.1vw}
+}
